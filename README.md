@@ -30,6 +30,4 @@ java -jar group-buy-market-app/target/group-buy-market-app.jar
 
 应用默认监听 `8091`。本地依赖端口为 MySQL `13306`、Redis `16379`、RabbitMQ `5672`。首次创建 MySQL 容器时会加载示例活动、商品和优惠数据。
 
-## 源码来源
 
-基于小傅哥（Fuzhengwei）的拼团交易营销工程进行个人学习与实践。 [原始项目仓库](https://gitcode.net/KnowledgePlanet/group-buy-market)
